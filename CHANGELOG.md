@@ -2,6 +2,51 @@ Buession Parent Changelog
 ===========================
 
 
+## [5.0.2](https://github.com/buession/buession-parent/releases/tag/v5.0.2) (2026-12-28)
+
+### 🔨依赖升级
+
+- [apache commons-lang3](https://commons.apache.org/proper/commons-lang/) 版本升级至 3.22.0
+- [slf4j](http://www.slf4j.org) 版本升级至 2.0.20
+- [elasticsearch](https://github.com/elastic/elasticsearch) 版本升级至 9.5.7
+- [fastjson2](https://github.com/alibaba/fastjson2) 版本升级至 2.0.66
+- [fasterxml jackson](http://github.com/FasterXML/jackson) 版本升级至 2.23.0
+- [gson](https://mvnrepository.com/artifact/com.google.code.gson/gson) 版本升级至 2.15.0
+- [guava](https://github.com/google/guava) 版本升级至 33.8.0-jre
+- [google protobuf](https://github.com/google/protobuf-java) 版本升级至 4.36.2
+- [jedis](https://github.com/redis/jedis) 版本升级至 8.1.0
+- [hibernate-validator](https://github.com/hibernate/hibernate-validator) 版本升级至 9.2.0.Final
+- [hibernate-core](https://github.com/hibernate/hibernate-orm) 版本升级至 7.4.17.Final
+- [elasticsearch](https://github.com/elastic/elasticsearch) 版本升级至 9.5.7
+- [bouncycastle](https://www.bouncycastle.org/download/bouncy-castle-java/) 版本升级至 1.87
+- [tomcat-jdbc](https://tomcat.apache.org/) 版本升级至 11.0.29
+- [apache httpcore5](https://hc.apache.org/httpcomponents-client-ga/) 版本升级至 5.5
+- [apache httpclient5](https://hc.apache.org/httpcomponents-client-ga/) 版本升级至 5.6.5
+- [pac4j](https://github.com/pac4j/pac4j) 版本升级至 6.7.0
+- [mybatis](http://www.mybatis.org/mybatis-3) 版本升级至 3.6.0
+- [mongodb](https://github.com/mongodb/mongo-java-driver) 版本升级至 5.15.0
+- [aspectj](https://www.eclipse.org/aspectj/) 版本升级至 1.9.27
+- [apache kafka](https://kafka.apache.org/) 版本升级至 4.3.2
+- [kotlin](https://kotlinlang.org/) 版本升级至 2.4.21
+- [lettuce](https://github.com/lettuce-io/lettuce-core) 版本升级至 7.9.0.RELEASE
+- [projectreactor reactor-core](https://github.com/reactor/reactor-core) 版本升级至 3.8.9
+- [mysql-connector-j](http://dev.mysql.com/doc/connector-j/en/) 版本升级至 26.10.0
+
+
+### 🔔 变化
+
+- 删除 apache commons-jexl3
+- 删除 jakarta.jms-api
+- 删除 jakarta.jws-api
+- 删除 jakarta.xml.bind-api
+- 删除 jakarta.xml.ws-api
+- 删除 jakarta.ws.rs-api
+- 删除 org.springframework.integration
+- 删除 spring-data-redis
+- 删除 cglib-nodep
+
+
+
 ## [5.0.1](https://github.com/buession/buession-parent/releases/tag/v5.0.1) (2026-11-24)
 
 ### 🔨依赖升级

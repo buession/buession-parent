@@ -2,7 +2,7 @@ Buession Parent Changelog
 ===========================
 
 
-## [5.0.2](https://github.com/buession/buession-parent/releases/tag/v5.0.2) (2026-12-xx)
+## [5.0.2](https://github.com/buession/buession-parent/releases/tag/v5.0.2) (2026-12-28)
 
 ### 🔨依赖升级
 

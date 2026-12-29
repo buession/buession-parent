@@ -2,6 +2,56 @@ Buession Parent Changelog
 ===========================
 
 
+## [6.0.0](https://github.com/buession/buession-parent/releases/tag/v6.0.0) (2027-01-xx)
+
+### 🔨依赖升级
+
+- [springframework](https://github.com/spring-projects/spring-framework) 版本升级至 7.1.1
+- [spring-kafka](https://github.com/spring-projects/spring-kafka) 版本升级至 4.2.1
+- [spring rabbit](https://github.com/spring-projects/spring-rabbit) 版本升级至 4.2.1
+- [spring-data-elasticsearch](https://github.com/spring-projects/spring-data-elasticsearch) 版本升级至 6.2.1
+- [spring-data-mongodb](https://spring.io/projects/spring-data-mongodb) 版本升级至 5.2.1
+- [spring security](https://spring.io/projects/spring-security) 版本升级至 7.2.1
+- [spring webflow](https://github.com/spring-projects/spring-webflow) 版本升级至 4.0.3
+- [jakarta.el-api](https://projects.eclipse.org/projects/ee4j.el) 版本升级至 6.1.0-M3
+- [jakarta.persistence-api](https://github.com/jakartaee/persistence) 版本升级至 4.0.0-M8
+- [kotlin](https://kotlinlang.org/) 版本升级至 2.5.0
+- [tomcat-jdbc](https://tomcat.apache.org/) 版本升级至 11.0.30
+- [mssql-jdbc](https://github.com/Microsoft/mssql-jdbc) 版本升级至 13.6.3.jre11
+- [oracle ucp](https://www.oracle.com/database/technologies/maven-central-guide.html) 版本升级至 23.26.4.0.0
+- [mongodb](https://github.com/mongodb/mongo-java-driver) 版本升级至 5.17.0
+- [apache kafka](https://kafka.apache.org/) 版本升级至 4.4.0
+- [rabbitmq amqp-client](https://www.rabbitmq.com) 版本升级至 5.39.0
+- [google protobuf](https://github.com/google/protobuf-java) 版本升级至 4.37.1
+- [fastjson2](https://github.com/alibaba/fastjson2) 版本升级至 2.0.67
+- [pac4j](https://github.com/pac4j/pac4j) 版本升级至 6.7.1
+- [apache shiro](https://github.com/apache/shiro) 版本升级至 3.0.2
+- [projectreactor reactor-core](https://github.com/reactor/reactor-core) 版本升级至 3.9.1
+- [hibernate-core](https://github.com/hibernate/hibernate-orm) 版本升级至 7.4.18.Final
+- [joda-time](https://www.joda.org/joda-time/) 版本升级至 2.15.2
+- [elasticsearch](https://github.com/elastic/elasticsearch) 版本升级至 9.6.0
+- [reactor-netty-http](https://github.com/reactor/reactor-netty) 版本升级至 1.4.1
+- [netty](https://netty.io/) 版本升级至 4.2.22.Final
+- [apache httpcore5](https://hc.apache.org/httpcomponents-client-ga/) 版本升级至 5.5.1
+- [apache httpclient5](https://hc.apache.org/httpcomponents-client-ga/) 版本升级至 5.7
+
+
+### 🔔 变化
+
+- 删除 commons-configuration:commons-configuration
+- 删除 jakarta.jms-api
+- 删除 jakarta.jws-api
+- 删除 jakarta.xml.bind-api
+- 删除 jakarta.xml.ws-api
+- 删除 jakarta.ws.rs-api
+- 删除 org.springframework.integration
+- 删除 spring-data-redis
+- 删除 cglib-nodep
+
+
+---
+
+
 ## [5.0.2](https://github.com/buession/buession-parent/releases/tag/v5.0.2) (2026-12-28)
 
 ### 🔨依赖升级
@@ -31,6 +81,8 @@ Buession Parent Changelog
 - [lettuce](https://github.com/lettuce-io/lettuce-core) 版本升级至 7.9.0.RELEASE
 - [projectreactor reactor-core](https://github.com/reactor/reactor-core) 版本升级至 3.8.9
 - [mysql-connector-j](http://dev.mysql.com/doc/connector-j/en/) 版本升级至 26.10.0
+- [io.micrometer](https://github.com/micrometer-metrics/micrometer) 版本升级至 1.18.1
+- [okhttp3](https://square.github.io/okhttp/) 版本升级至 5.5.1
 
 
 ### 🔔 变化
